@@ -422,8 +422,8 @@ export default function PubPage() {
                 SEA Lab at Columbia University
               </a>
               {" · "}
-              <a href="https://sea-lab.space/publication/zou-mind-2026/" target="_blank" rel="noopener noreferrer" className="hover:underline">
-                Paper page on the lab site
+              <a href="https://sea-lab.space/publication/" target="_blank" rel="noopener noreferrer" className="hover:underline">
+                All lab publications
               </a>
             </p>
           </div>
